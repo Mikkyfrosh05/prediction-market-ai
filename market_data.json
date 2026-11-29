@@ -1,21 +1,21 @@
 {
-  "updated_at": "2026-11-29T02:22:58.348129+00:00",
+  "updated_at": "2026-11-29T10:40:46.099447+00:00",
   "asset": "BTC",
   "market_type": "CRYPTO_UP_DOWN",
   "timeframe": "5 minutes",
   "duration_seconds": 300,
-  "total_markets": 3,
+  "total_markets": 13,
   "markets": [
     {
-      "boostEndsAt": "2026-11-29T02:25:00.000Z",
-      "boostStartsAt": "2026-11-29T02:20:00.000Z",
-      "categorySlug": "btc-updown-5m-1795918800",
-      "conditionId": "0x09e1383250e1c5621b80bca7fa6fef209303c97b7c19030ef808d0d945f1078f",
-      "createdAt": "2026-11-28T02:20:01.000Z",
+      "boostEndsAt": "2026-11-29T10:45:00.000Z",
+      "boostStartsAt": "2026-11-29T10:40:00.000Z",
+      "categorySlug": "btc-updown-5m-1795948800",
+      "conditionId": "0xec6dbee2ebf4522153404c696df3fc4bd3b387b3c9f5502489c710d4a9229ea3",
+      "createdAt": "2026-11-28T10:40:01.000Z",
       "decimalPrecision": 2,
       "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
       "feeRateBps": 200,
-      "id": 4870942,
+      "id": 4876348,
       "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
       "isBoosted": false,
       "isNegRisk": false,
@@ -25,57 +25,57 @@
       "makerFeeBps": 0,
       "marketType": null,
       "marketVariant": "CRYPTO_UP_DOWN",
-      "oracleQuestionId": "0xaf04695694ee983c51eba9a13fbcc388a1a09cf7dae1799efb8ec2696e17e5ab",
+      "oracleQuestionId": "0x1d0a0cc4afed703badee956a9a062a12d43bb3cd27a31162907f7218fb3e4511",
       "outcomes": [
         {
           "bestAsk": {
-            "price": 0.89,
-            "size": 183
+            "price": 0.39,
+            "size": 97.1609756097561
           },
           "bestBid": {
-            "price": 0.88,
-            "size": 1141.2266666666667
+            "price": 0.38,
+            "size": 2082.5699999999997
           },
           "indexSet": 1,
           "name": "Up",
-          "onChainId": "55166889475441884259036736960772989178751272413380382854046138323124794561591",
+          "onChainId": "48587118480651049422660473629861244612754408983965020324981986989304329717570",
           "status": null,
           "team": null,
           "variantData": null
         },
         {
           "bestAsk": {
-            "price": 0.12,
-            "size": 1141.2266666666667
+            "price": 0.62,
+            "size": 2082.5699999999997
           },
           "bestBid": {
-            "price": 0.11,
-            "size": 183
+            "price": 0.61,
+            "size": 97.1609756097561
           },
           "indexSet": 2,
           "name": "Down",
-          "onChainId": "88464669400934220674266854916281372224663896988269509501120610138061511295668",
+          "onChainId": "79111526797094739608012781720156641238799783447173915237523796119324537569109",
           "status": null,
           "team": null,
           "variantData": null
         }
       ],
       "polymarketConditionIds": [],
-      "question": "Bitcoin Up or Down - November 28, 9:20PM-9:25PM ET",
+      "question": "Bitcoin Up or Down - November 29, 5:40AM-5:45AM ET",
       "questionIndex": null,
       "resolution": null,
       "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
       "rewards": {
         "current": {
-          "endsAt": "2026-11-29T02:25:00.000Z",
+          "endsAt": "2026-11-29T10:45:00.000Z",
           "hourlyRate": 3000,
-          "startsAt": "2026-11-29T02:20:00.000Z"
+          "startsAt": "2026-11-29T10:40:00.000Z"
         },
         "schedule": [
           {
-            "endsAt": "2026-11-29T02:25:00.000Z",
+            "endsAt": "2026-11-29T10:45:00.000Z",
             "hourlyRate": 3000,
-            "startsAt": "2026-11-29T02:20:00.000Z"
+            "startsAt": "2026-11-29T10:40:00.000Z"
           }
         ]
       },
@@ -90,37 +90,37 @@
       "spreadThreshold": 0.06,
       "status": "REGISTERED",
       "team": null,
-      "title": "Bitcoin Up or Down - November 28, 9:20PM-9:25PM ET",
+      "title": "Bitcoin Up or Down - November 29, 5:40AM-5:45AM ET",
       "tradingStatus": "OPEN",
       "variantData": {
         "endPrice": null,
         "priceFeedId": "0x0003ef42b4d20a19409a187c39670a6f5be7ce17fc78c290d25eb45bbf769d37",
         "priceFeedProvider": "CHAINLINK",
         "priceFeedSymbol": "BTCUSDT",
-        "startPrice": 59307.815,
+        "startPrice": 58449.425,
         "type": "CRYPTO_UP_DOWN"
       },
-      "category_id": 827249,
-      "category_slug": "btc-updown-5m-1795918800",
-      "category_title": "Bitcoin Up or Down - November 28, 9:20PM-9:25PM ET",
-      "startsAt": "2026-11-29T02:20:00.000Z",
-      "endsAt": "2026-11-29T02:25:00.000Z",
+      "category_id": 828667,
+      "category_slug": "btc-updown-5m-1795948800",
+      "category_title": "Bitcoin Up or Down - November 29, 5:40AM-5:45AM ET",
+      "startsAt": "2026-11-29T10:40:00.000Z",
+      "endsAt": "2026-11-29T10:45:00.000Z",
       "duration_seconds": 300,
       "price_feed_symbol": "BTCUSDT",
       "crypto_variant": "CRYPTO_UP_DOWN",
-      "crypto_start_price": 59307.815,
+      "crypto_start_price": 58449.425,
       "crypto_end_price": null
     },
     {
-      "boostEndsAt": "2026-11-29T02:30:00.000Z",
-      "boostStartsAt": "2026-11-29T02:25:00.000Z",
-      "categorySlug": "btc-updown-5m-1795919100",
-      "conditionId": "0xd76bb48484c9bc75af0c64738904a4035fc8e894212cd3b838a27010a0d1c24f",
-      "createdAt": "2026-11-28T02:25:01.000Z",
+      "boostEndsAt": "2026-11-29T10:50:00.000Z",
+      "boostStartsAt": "2026-11-29T10:45:00.000Z",
+      "categorySlug": "btc-updown-5m-1795949100",
+      "conditionId": "0xcc9a9082a64b6f2eb5e02d2834771a607198e5ffa2f9b2b0e3ace43205d27e89",
+      "createdAt": "2026-11-28T10:45:02.000Z",
       "decimalPrecision": 2,
       "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
       "feeRateBps": 200,
-      "id": 4871017,
+      "id": 4876352,
       "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
       "isBoosted": false,
       "isNegRisk": false,
@@ -130,43 +130,43 @@
       "makerFeeBps": 0,
       "marketType": null,
       "marketVariant": "CRYPTO_UP_DOWN",
-      "oracleQuestionId": "0x51943a83d77659ca5ce7a31ab0aa549fd290463c6ba848dcfd8bfdf086a3e12b",
+      "oracleQuestionId": "0xcb57ed7369d6a44b71633f1c11a687df732f8e1500ca05ee1cbb49d62862c528",
       "outcomes": [
         {
           "bestAsk": {
-            "price": 0.5,
-            "size": 330
+            "price": 0.52,
+            "size": 484.64362592307697
           },
           "bestBid": {
-            "price": 0.49,
-            "size": 336.5061764705883
+            "price": 0.51,
+            "size": 240.189707
           },
           "indexSet": 1,
           "name": "Up",
-          "onChainId": "102825314344389321771853512199053814803195520587890013235513845237460096901397",
+          "onChainId": "97115482570898865782204907151271673215057740422652228519104483961068315718411",
           "status": null,
           "team": null,
           "variantData": null
         },
         {
           "bestAsk": {
-            "price": 0.51,
-            "size": 336.5061764705883
+            "price": 0.49,
+            "size": 240.189707
           },
           "bestBid": {
-            "price": 0.5,
-            "size": 330
+            "price": 0.48,
+            "size": 484.64362592307697
           },
           "indexSet": 2,
           "name": "Down",
-          "onChainId": "51134843616468696814939893121274154990246067759305577882651039716690938323571",
+          "onChainId": "15407664755074139723505692482008904379458410636458483058758357108310654259212",
           "status": null,
           "team": null,
           "variantData": null
         }
       ],
       "polymarketConditionIds": [],
-      "question": "Bitcoin Up or Down - November 28, 9:25PM-9:30PM ET",
+      "question": "Bitcoin Up or Down - November 29, 5:45AM-5:50AM ET",
       "questionIndex": null,
       "resolution": null,
       "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
@@ -174,9 +174,9 @@
         "current": null,
         "schedule": [
           {
-            "endsAt": "2026-11-29T02:30:00.000Z",
+            "endsAt": "2026-11-29T10:50:00.000Z",
             "hourlyRate": 3000,
-            "startsAt": "2026-11-29T02:25:00.000Z"
+            "startsAt": "2026-11-29T10:45:00.000Z"
           }
         ]
       },
@@ -191,7 +191,7 @@
       "spreadThreshold": 0.06,
       "status": "REGISTERED",
       "team": null,
-      "title": "Bitcoin Up or Down - November 28, 9:25PM-9:30PM ET",
+      "title": "Bitcoin Up or Down - November 29, 5:45AM-5:50AM ET",
       "tradingStatus": "OPEN",
       "variantData": {
         "endPrice": null,
@@ -201,11 +201,11 @@
         "startPrice": null,
         "type": "CRYPTO_UP_DOWN"
       },
-      "category_id": 827253,
-      "category_slug": "btc-updown-5m-1795919100",
-      "category_title": "Bitcoin Up or Down - November 28, 9:25PM-9:30PM ET",
-      "startsAt": "2026-11-29T02:25:00.000Z",
-      "endsAt": "2026-11-29T02:30:00.000Z",
+      "category_id": 828671,
+      "category_slug": "btc-updown-5m-1795949100",
+      "category_title": "Bitcoin Up or Down - November 29, 5:45AM-5:50AM ET",
+      "startsAt": "2026-11-29T10:45:00.000Z",
+      "endsAt": "2026-11-29T10:50:00.000Z",
       "duration_seconds": 300,
       "price_feed_symbol": "BTCUSDT",
       "crypto_variant": "CRYPTO_UP_DOWN",
@@ -213,15 +213,15 @@
       "crypto_end_price": null
     },
     {
-      "boostEndsAt": "2026-11-29T02:35:00.000Z",
-      "boostStartsAt": "2026-11-29T02:30:00.000Z",
-      "categorySlug": "btc-updown-5m-1795919400",
-      "conditionId": "0x7630ccca2bdf929dc66c38632b88b6d0320159837fdf17d4974255560e250322",
-      "createdAt": "2026-11-28T02:30:02.000Z",
+      "boostEndsAt": "2026-11-29T10:55:00.000Z",
+      "boostStartsAt": "2026-11-29T10:50:00.000Z",
+      "categorySlug": "btc-updown-5m-1795949400",
+      "conditionId": "0x4d6cb92dc55c247a25b63fe0d9ffaa1dc3e7d64baf307734bc3c65b9471845c1",
+      "createdAt": "2026-11-28T10:50:01.000Z",
       "decimalPrecision": 2,
       "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
       "feeRateBps": 200,
-      "id": 4871139,
+      "id": 4876378,
       "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
       "isBoosted": false,
       "isNegRisk": false,
@@ -231,43 +231,43 @@
       "makerFeeBps": 0,
       "marketType": null,
       "marketVariant": "CRYPTO_UP_DOWN",
-      "oracleQuestionId": "0x12bc100463c548af7dbb33687e349f104886b4ecf181d3aae41a24a496c4eef2",
+      "oracleQuestionId": "0x52dada6cfd106d1f64cee399d6149abe69938661ff3241e90d6950eaa33a7d07",
       "outcomes": [
         {
           "bestAsk": {
-            "price": 0.5,
-            "size": 251
+            "price": 0.51,
+            "size": 537.1004947450981
           },
           "bestBid": {
-            "price": 0.49,
-            "size": 558.6033725490196
+            "price": 0.5,
+            "size": 144.89324
           },
           "indexSet": 1,
           "name": "Up",
-          "onChainId": "66224564265224040455841749757048883689791492604229407696142450215978297796353",
+          "onChainId": "14681184681925780552470588274278357005392304891802088629662990985777660725601",
           "status": null,
           "team": null,
           "variantData": null
         },
         {
           "bestAsk": {
-            "price": 0.51,
-            "size": 558.6033725490196
+            "price": 0.5,
+            "size": 144.89324
           },
           "bestBid": {
-            "price": 0.5,
-            "size": 251
+            "price": 0.49,
+            "size": 537.1004947450981
           },
           "indexSet": 2,
           "name": "Down",
-          "onChainId": "93283117119551878831042969241066908046141691309057049864171724572934334100684",
+          "onChainId": "7959320065485005154355600489231974332016725324448969563942552269584709426962",
           "status": null,
           "team": null,
           "variantData": null
         }
       ],
       "polymarketConditionIds": [],
-      "question": "Bitcoin Up or Down - November 28, 9:30PM-9:35PM ET",
+      "question": "Bitcoin Up or Down - November 29, 5:50AM-5:55AM ET",
       "questionIndex": null,
       "resolution": null,
       "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
@@ -275,9 +275,9 @@
         "current": null,
         "schedule": [
           {
-            "endsAt": "2026-11-29T02:35:00.000Z",
+            "endsAt": "2026-11-29T10:55:00.000Z",
             "hourlyRate": 3000,
-            "startsAt": "2026-11-29T02:30:00.000Z"
+            "startsAt": "2026-11-29T10:50:00.000Z"
           }
         ]
       },
@@ -292,7 +292,7 @@
       "spreadThreshold": 0.06,
       "status": "REGISTERED",
       "team": null,
-      "title": "Bitcoin Up or Down - November 28, 9:30PM-9:35PM ET",
+      "title": "Bitcoin Up or Down - November 29, 5:50AM-5:55AM ET",
       "tradingStatus": "OPEN",
       "variantData": {
         "endPrice": null,
@@ -302,11 +302,1021 @@
         "startPrice": null,
         "type": "CRYPTO_UP_DOWN"
       },
-      "category_id": 827261,
-      "category_slug": "btc-updown-5m-1795919400",
-      "category_title": "Bitcoin Up or Down - November 28, 9:30PM-9:35PM ET",
-      "startsAt": "2026-11-29T02:30:00.000Z",
-      "endsAt": "2026-11-29T02:35:00.000Z",
+      "category_id": 828693,
+      "category_slug": "btc-updown-5m-1795949400",
+      "category_title": "Bitcoin Up or Down - November 29, 5:50AM-5:55AM ET",
+      "startsAt": "2026-11-29T10:50:00.000Z",
+      "endsAt": "2026-11-29T10:55:00.000Z",
+      "duration_seconds": 300,
+      "price_feed_symbol": "BTCUSDT",
+      "crypto_variant": "CRYPTO_UP_DOWN",
+      "crypto_start_price": null,
+      "crypto_end_price": null
+    },
+    {
+      "boostEndsAt": "2026-11-29T11:00:00.000Z",
+      "boostStartsAt": "2026-11-29T10:55:00.000Z",
+      "categorySlug": "btc-updown-5m-1795949700",
+      "conditionId": "0x3e5d50ecc6d8bd2bb5b66122e37f52de1f3f658dda4c307d0dd62e655d551607",
+      "createdAt": "2026-11-28T10:55:02.000Z",
+      "decimalPrecision": 2,
+      "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
+      "feeRateBps": 200,
+      "id": 4876382,
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
+      "isBoosted": false,
+      "isNegRisk": false,
+      "isVisible": true,
+      "isYieldBearing": false,
+      "kalshiMarketTicker": null,
+      "makerFeeBps": 0,
+      "marketType": null,
+      "marketVariant": "CRYPTO_UP_DOWN",
+      "oracleQuestionId": "0x3d63b06ab6a1b3f7f84d06057a9f3174f4a1dd7b3023eef577ea8dafc1f676ee",
+      "outcomes": [
+        {
+          "bestAsk": {
+            "price": 0.51,
+            "size": 343.072
+          },
+          "bestBid": {
+            "price": 0.5,
+            "size": 133.7203
+          },
+          "indexSet": 1,
+          "name": "Up",
+          "onChainId": "96994906532322885305262737567449908427223946251726342750653852031132453290671",
+          "status": null,
+          "team": null,
+          "variantData": null
+        },
+        {
+          "bestAsk": {
+            "price": 0.5,
+            "size": 133.7203
+          },
+          "bestBid": {
+            "price": 0.49,
+            "size": 343.072
+          },
+          "indexSet": 2,
+          "name": "Down",
+          "onChainId": "11685367611848423994596868481608916621206316850063073482542932819079105686651",
+          "status": null,
+          "team": null,
+          "variantData": null
+        }
+      ],
+      "polymarketConditionIds": [],
+      "question": "Bitcoin Up or Down - November 29, 5:55AM-6AM ET",
+      "questionIndex": null,
+      "resolution": null,
+      "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
+      "rewards": {
+        "current": null,
+        "schedule": [
+          {
+            "endsAt": "2026-11-29T11:00:00.000Z",
+            "hourlyRate": 3000,
+            "startsAt": "2026-11-29T10:55:00.000Z"
+          }
+        ]
+      },
+      "seriesSlug": "btc-updown-5m",
+      "shareThreshold": 100,
+      "speedBump": {
+        "delayMs": 150,
+        "isRemovalLocked": true,
+        "liveDelayMs": null,
+        "liveFrom": null
+      },
+      "spreadThreshold": 0.06,
+      "status": "REGISTERED",
+      "team": null,
+      "title": "Bitcoin Up or Down - November 29, 5:55AM-6AM ET",
+      "tradingStatus": "OPEN",
+      "variantData": {
+        "endPrice": null,
+        "priceFeedId": "0x0003ef42b4d20a19409a187c39670a6f5be7ce17fc78c290d25eb45bbf769d37",
+        "priceFeedProvider": "CHAINLINK",
+        "priceFeedSymbol": "BTCUSDT",
+        "startPrice": null,
+        "type": "CRYPTO_UP_DOWN"
+      },
+      "category_id": 828696,
+      "category_slug": "btc-updown-5m-1795949700",
+      "category_title": "Bitcoin Up or Down - November 29, 5:55AM-6AM ET",
+      "startsAt": "2026-11-29T10:55:00.000Z",
+      "endsAt": "2026-11-29T11:00:00.000Z",
+      "duration_seconds": 300,
+      "price_feed_symbol": "BTCUSDT",
+      "crypto_variant": "CRYPTO_UP_DOWN",
+      "crypto_start_price": null,
+      "crypto_end_price": null
+    },
+    {
+      "boostEndsAt": "2026-11-29T11:05:00.000Z",
+      "boostStartsAt": "2026-11-29T11:00:00.000Z",
+      "categorySlug": "btc-updown-5m-1795950000",
+      "conditionId": "0x59641f823f8c8a6249d29700f0854de9c3ce20e612b8754e844e58c4147f8f23",
+      "createdAt": "2026-11-28T11:00:01.000Z",
+      "decimalPrecision": 2,
+      "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
+      "feeRateBps": 200,
+      "id": 4876390,
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
+      "isBoosted": false,
+      "isNegRisk": false,
+      "isVisible": true,
+      "isYieldBearing": false,
+      "kalshiMarketTicker": null,
+      "makerFeeBps": 0,
+      "marketType": null,
+      "marketVariant": "CRYPTO_UP_DOWN",
+      "oracleQuestionId": "0x385a097cc3f6d342f7c1c106caf37eb4b553949b2685d426187ee62543210c17",
+      "outcomes": [
+        {
+          "bestAsk": {
+            "price": 0.5,
+            "size": 164.32843
+          },
+          "bestBid": {
+            "price": 0.49,
+            "size": 230.912
+          },
+          "indexSet": 1,
+          "name": "Up",
+          "onChainId": "48815592998489575290872432470369780500607740671699107968742543645973274563479",
+          "status": null,
+          "team": null,
+          "variantData": null
+        },
+        {
+          "bestAsk": {
+            "price": 0.51,
+            "size": 230.912
+          },
+          "bestBid": {
+            "price": 0.5,
+            "size": 164.32843
+          },
+          "indexSet": 2,
+          "name": "Down",
+          "onChainId": "91399293516571322848322398435591184236768537212023766036483091327823339431940",
+          "status": null,
+          "team": null,
+          "variantData": null
+        }
+      ],
+      "polymarketConditionIds": [],
+      "question": "Bitcoin Up or Down - November 29, 6AM-6:05AM ET",
+      "questionIndex": null,
+      "resolution": null,
+      "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
+      "rewards": {
+        "current": null,
+        "schedule": [
+          {
+            "endsAt": "2026-11-29T11:05:00.000Z",
+            "hourlyRate": 3000,
+            "startsAt": "2026-11-29T11:00:00.000Z"
+          }
+        ]
+      },
+      "seriesSlug": "btc-updown-5m",
+      "shareThreshold": 100,
+      "speedBump": {
+        "delayMs": 150,
+        "isRemovalLocked": true,
+        "liveDelayMs": null,
+        "liveFrom": null
+      },
+      "spreadThreshold": 0.06,
+      "status": "REGISTERED",
+      "team": null,
+      "title": "Bitcoin Up or Down - November 29, 6AM-6:05AM ET",
+      "tradingStatus": "OPEN",
+      "variantData": {
+        "endPrice": null,
+        "priceFeedId": "0x0003ef42b4d20a19409a187c39670a6f5be7ce17fc78c290d25eb45bbf769d37",
+        "priceFeedProvider": "CHAINLINK",
+        "priceFeedSymbol": "BTCUSDT",
+        "startPrice": null,
+        "type": "CRYPTO_UP_DOWN"
+      },
+      "category_id": 828703,
+      "category_slug": "btc-updown-5m-1795950000",
+      "category_title": "Bitcoin Up or Down - November 29, 6AM-6:05AM ET",
+      "startsAt": "2026-11-29T11:00:00.000Z",
+      "endsAt": "2026-11-29T11:05:00.000Z",
+      "duration_seconds": 300,
+      "price_feed_symbol": "BTCUSDT",
+      "crypto_variant": "CRYPTO_UP_DOWN",
+      "crypto_start_price": null,
+      "crypto_end_price": null
+    },
+    {
+      "boostEndsAt": "2026-11-29T11:10:00.000Z",
+      "boostStartsAt": "2026-11-29T11:05:00.000Z",
+      "categorySlug": "btc-updown-5m-1795950300",
+      "conditionId": "0xda31bdbd30d5e0b403adbbb2df61267be9659612ff954dded2154f2353a8e819",
+      "createdAt": "2026-11-28T11:05:01.000Z",
+      "decimalPrecision": 2,
+      "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
+      "feeRateBps": 200,
+      "id": 4876419,
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
+      "isBoosted": false,
+      "isNegRisk": false,
+      "isVisible": true,
+      "isYieldBearing": false,
+      "kalshiMarketTicker": null,
+      "makerFeeBps": 0,
+      "marketType": null,
+      "marketVariant": "CRYPTO_UP_DOWN",
+      "oracleQuestionId": "0x9935e0828bd56c7e3a8d0acf127e2d54993a0ae2e1029cb0d1141c5a060af3e6",
+      "outcomes": [
+        {
+          "bestAsk": {
+            "price": 0.5,
+            "size": 164.32843
+          },
+          "bestBid": {
+            "price": 0.49,
+            "size": 221.112
+          },
+          "indexSet": 1,
+          "name": "Up",
+          "onChainId": "64894518725382210783840824483669879902835193513894119637585633987708304946567",
+          "status": null,
+          "team": null,
+          "variantData": null
+        },
+        {
+          "bestAsk": {
+            "price": 0.51,
+            "size": 221.112
+          },
+          "bestBid": {
+            "price": 0.5,
+            "size": 164.32843
+          },
+          "indexSet": 2,
+          "name": "Down",
+          "onChainId": "92452549236036171592685922980837163319501506627804196919104143405386278587141",
+          "status": null,
+          "team": null,
+          "variantData": null
+        }
+      ],
+      "polymarketConditionIds": [],
+      "question": "Bitcoin Up or Down - November 29, 6:05AM-6:10AM ET",
+      "questionIndex": null,
+      "resolution": null,
+      "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
+      "rewards": {
+        "current": null,
+        "schedule": [
+          {
+            "endsAt": "2026-11-29T11:10:00.000Z",
+            "hourlyRate": 3000,
+            "startsAt": "2026-11-29T11:05:00.000Z"
+          }
+        ]
+      },
+      "seriesSlug": "btc-updown-5m",
+      "shareThreshold": 100,
+      "speedBump": {
+        "delayMs": 150,
+        "isRemovalLocked": true,
+        "liveDelayMs": null,
+        "liveFrom": null
+      },
+      "spreadThreshold": 0.06,
+      "status": "REGISTERED",
+      "team": null,
+      "title": "Bitcoin Up or Down - November 29, 6:05AM-6:10AM ET",
+      "tradingStatus": "OPEN",
+      "variantData": {
+        "endPrice": null,
+        "priceFeedId": "0x0003ef42b4d20a19409a187c39670a6f5be7ce17fc78c290d25eb45bbf769d37",
+        "priceFeedProvider": "CHAINLINK",
+        "priceFeedSymbol": "BTCUSDT",
+        "startPrice": null,
+        "type": "CRYPTO_UP_DOWN"
+      },
+      "category_id": 828730,
+      "category_slug": "btc-updown-5m-1795950300",
+      "category_title": "Bitcoin Up or Down - November 29, 6:05AM-6:10AM ET",
+      "startsAt": "2026-11-29T11:05:00.000Z",
+      "endsAt": "2026-11-29T11:10:00.000Z",
+      "duration_seconds": 300,
+      "price_feed_symbol": "BTCUSDT",
+      "crypto_variant": "CRYPTO_UP_DOWN",
+      "crypto_start_price": null,
+      "crypto_end_price": null
+    },
+    {
+      "boostEndsAt": "2026-11-29T11:15:00.000Z",
+      "boostStartsAt": "2026-11-29T11:10:00.000Z",
+      "categorySlug": "btc-updown-5m-1795950600",
+      "conditionId": "0x93f9ca3a95db05404eb613b8245707ceba2876863d86405160b27dc3c564d45e",
+      "createdAt": "2026-11-28T11:10:01.000Z",
+      "decimalPrecision": 2,
+      "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
+      "feeRateBps": 200,
+      "id": 4876439,
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
+      "isBoosted": false,
+      "isNegRisk": false,
+      "isVisible": true,
+      "isYieldBearing": false,
+      "kalshiMarketTicker": null,
+      "makerFeeBps": 0,
+      "marketType": null,
+      "marketVariant": "CRYPTO_UP_DOWN",
+      "oracleQuestionId": "0xc27d924c2a9833def799440d5529df61e7e20ebdfe14e216ba4e6a911f73acaa",
+      "outcomes": [
+        {
+          "bestAsk": {
+            "price": 0.51,
+            "size": 341.042
+          },
+          "bestBid": {
+            "price": 0.5,
+            "size": 133.7203
+          },
+          "indexSet": 1,
+          "name": "Up",
+          "onChainId": "104405154739102801004608965248596525165315020090693757972348519662117777485598",
+          "status": null,
+          "team": null,
+          "variantData": null
+        },
+        {
+          "bestAsk": {
+            "price": 0.5,
+            "size": 133.7203
+          },
+          "bestBid": {
+            "price": 0.49,
+            "size": 341.042
+          },
+          "indexSet": 2,
+          "name": "Down",
+          "onChainId": "110418728149833571760797184452989263667053761205602429891615954660096549118070",
+          "status": null,
+          "team": null,
+          "variantData": null
+        }
+      ],
+      "polymarketConditionIds": [],
+      "question": "Bitcoin Up or Down - November 29, 6:10AM-6:15AM ET",
+      "questionIndex": null,
+      "resolution": null,
+      "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
+      "rewards": {
+        "current": null,
+        "schedule": [
+          {
+            "endsAt": "2026-11-29T11:15:00.000Z",
+            "hourlyRate": 3000,
+            "startsAt": "2026-11-29T11:10:00.000Z"
+          }
+        ]
+      },
+      "seriesSlug": "btc-updown-5m",
+      "shareThreshold": 100,
+      "speedBump": {
+        "delayMs": 150,
+        "isRemovalLocked": true,
+        "liveDelayMs": null,
+        "liveFrom": null
+      },
+      "spreadThreshold": 0.06,
+      "status": "REGISTERED",
+      "team": null,
+      "title": "Bitcoin Up or Down - November 29, 6:10AM-6:15AM ET",
+      "tradingStatus": "OPEN",
+      "variantData": {
+        "endPrice": null,
+        "priceFeedId": "0x0003ef42b4d20a19409a187c39670a6f5be7ce17fc78c290d25eb45bbf769d37",
+        "priceFeedProvider": "CHAINLINK",
+        "priceFeedSymbol": "BTCUSDT",
+        "startPrice": null,
+        "type": "CRYPTO_UP_DOWN"
+      },
+      "category_id": 828736,
+      "category_slug": "btc-updown-5m-1795950600",
+      "category_title": "Bitcoin Up or Down - November 29, 6:10AM-6:15AM ET",
+      "startsAt": "2026-11-29T11:10:00.000Z",
+      "endsAt": "2026-11-29T11:15:00.000Z",
+      "duration_seconds": 300,
+      "price_feed_symbol": "BTCUSDT",
+      "crypto_variant": "CRYPTO_UP_DOWN",
+      "crypto_start_price": null,
+      "crypto_end_price": null
+    },
+    {
+      "boostEndsAt": "2026-11-29T11:20:00.000Z",
+      "boostStartsAt": "2026-11-29T11:15:00.000Z",
+      "categorySlug": "btc-updown-5m-1795950900",
+      "conditionId": "0x9cf50218dd15383d4bf0f2464a294e7e17fe0158fbc36fffef3348d24510021a",
+      "createdAt": "2026-11-28T11:15:02.000Z",
+      "decimalPrecision": 2,
+      "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
+      "feeRateBps": 200,
+      "id": 4876445,
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
+      "isBoosted": false,
+      "isNegRisk": false,
+      "isVisible": true,
+      "isYieldBearing": false,
+      "kalshiMarketTicker": null,
+      "makerFeeBps": 0,
+      "marketType": null,
+      "marketVariant": "CRYPTO_UP_DOWN",
+      "oracleQuestionId": "0x6d0aa64f7a13b6daf23e88470e0990151a8fda35f8aea8808d189db77cd98211",
+      "outcomes": [
+        {
+          "bestAsk": {
+            "price": 0.5,
+            "size": 170
+          },
+          "bestBid": {
+            "price": 0.49,
+            "size": 577.262
+          },
+          "indexSet": 1,
+          "name": "Up",
+          "onChainId": "65276339998509015885592122621493425476284412954549318126586951453476109332303",
+          "status": null,
+          "team": null,
+          "variantData": null
+        },
+        {
+          "bestAsk": {
+            "price": 0.51,
+            "size": 577.262
+          },
+          "bestBid": {
+            "price": 0.5,
+            "size": 170
+          },
+          "indexSet": 2,
+          "name": "Down",
+          "onChainId": "73949522971898210745376930507012876454402970278424603752896652449665316946141",
+          "status": null,
+          "team": null,
+          "variantData": null
+        }
+      ],
+      "polymarketConditionIds": [],
+      "question": "Bitcoin Up or Down - November 29, 6:15AM-6:20AM ET",
+      "questionIndex": null,
+      "resolution": null,
+      "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
+      "rewards": {
+        "current": null,
+        "schedule": [
+          {
+            "endsAt": "2026-11-29T11:20:00.000Z",
+            "hourlyRate": 3000,
+            "startsAt": "2026-11-29T11:15:00.000Z"
+          }
+        ]
+      },
+      "seriesSlug": "btc-updown-5m",
+      "shareThreshold": 100,
+      "speedBump": {
+        "delayMs": 150,
+        "isRemovalLocked": true,
+        "liveDelayMs": null,
+        "liveFrom": null
+      },
+      "spreadThreshold": 0.06,
+      "status": "REGISTERED",
+      "team": null,
+      "title": "Bitcoin Up or Down - November 29, 6:15AM-6:20AM ET",
+      "tradingStatus": "OPEN",
+      "variantData": {
+        "endPrice": null,
+        "priceFeedId": "0x0003ef42b4d20a19409a187c39670a6f5be7ce17fc78c290d25eb45bbf769d37",
+        "priceFeedProvider": "CHAINLINK",
+        "priceFeedSymbol": "BTCUSDT",
+        "startPrice": null,
+        "type": "CRYPTO_UP_DOWN"
+      },
+      "category_id": 828742,
+      "category_slug": "btc-updown-5m-1795950900",
+      "category_title": "Bitcoin Up or Down - November 29, 6:15AM-6:20AM ET",
+      "startsAt": "2026-11-29T11:15:00.000Z",
+      "endsAt": "2026-11-29T11:20:00.000Z",
+      "duration_seconds": 300,
+      "price_feed_symbol": "BTCUSDT",
+      "crypto_variant": "CRYPTO_UP_DOWN",
+      "crypto_start_price": null,
+      "crypto_end_price": null
+    },
+    {
+      "boostEndsAt": "2026-11-29T11:25:00.000Z",
+      "boostStartsAt": "2026-11-29T11:20:00.000Z",
+      "categorySlug": "btc-updown-5m-1795951200",
+      "conditionId": "0xb9277f818a60e2b217d74e639ef8ad03906e3f64b5aac5b1f20443d5474214af",
+      "createdAt": "2026-11-28T11:20:01.000Z",
+      "decimalPrecision": 2,
+      "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
+      "feeRateBps": 200,
+      "id": 4876502,
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
+      "isBoosted": false,
+      "isNegRisk": false,
+      "isVisible": true,
+      "isYieldBearing": false,
+      "kalshiMarketTicker": null,
+      "makerFeeBps": 0,
+      "marketType": null,
+      "marketVariant": "CRYPTO_UP_DOWN",
+      "oracleQuestionId": "0xc144bf62be37d16405a432aaf7b1ac01d4f1992c1a43f996492add29a2976e14",
+      "outcomes": [
+        {
+          "bestAsk": {
+            "price": 0.5,
+            "size": 170
+          },
+          "bestBid": {
+            "price": 0.49,
+            "size": 627.2620000000001
+          },
+          "indexSet": 1,
+          "name": "Up",
+          "onChainId": "6015371651255959540863786326986163019150217478908063733519379139550820801533",
+          "status": null,
+          "team": null,
+          "variantData": null
+        },
+        {
+          "bestAsk": {
+            "price": 0.51,
+            "size": 627.2620000000001
+          },
+          "bestBid": {
+            "price": 0.5,
+            "size": 170
+          },
+          "indexSet": 2,
+          "name": "Down",
+          "onChainId": "91411819603461837955009270426215979169277089710657827988757901923480165781674",
+          "status": null,
+          "team": null,
+          "variantData": null
+        }
+      ],
+      "polymarketConditionIds": [],
+      "question": "Bitcoin Up or Down - November 29, 6:20AM-6:25AM ET",
+      "questionIndex": null,
+      "resolution": null,
+      "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
+      "rewards": {
+        "current": null,
+        "schedule": [
+          {
+            "endsAt": "2026-11-29T11:25:00.000Z",
+            "hourlyRate": 3000,
+            "startsAt": "2026-11-29T11:20:00.000Z"
+          }
+        ]
+      },
+      "seriesSlug": "btc-updown-5m",
+      "shareThreshold": 100,
+      "speedBump": {
+        "delayMs": 150,
+        "isRemovalLocked": true,
+        "liveDelayMs": null,
+        "liveFrom": null
+      },
+      "spreadThreshold": 0.06,
+      "status": "REGISTERED",
+      "team": null,
+      "title": "Bitcoin Up or Down - November 29, 6:20AM-6:25AM ET",
+      "tradingStatus": "OPEN",
+      "variantData": {
+        "endPrice": null,
+        "priceFeedId": "0x0003ef42b4d20a19409a187c39670a6f5be7ce17fc78c290d25eb45bbf769d37",
+        "priceFeedProvider": "CHAINLINK",
+        "priceFeedSymbol": "BTCUSDT",
+        "startPrice": null,
+        "type": "CRYPTO_UP_DOWN"
+      },
+      "category_id": 828764,
+      "category_slug": "btc-updown-5m-1795951200",
+      "category_title": "Bitcoin Up or Down - November 29, 6:20AM-6:25AM ET",
+      "startsAt": "2026-11-29T11:20:00.000Z",
+      "endsAt": "2026-11-29T11:25:00.000Z",
+      "duration_seconds": 300,
+      "price_feed_symbol": "BTCUSDT",
+      "crypto_variant": "CRYPTO_UP_DOWN",
+      "crypto_start_price": null,
+      "crypto_end_price": null
+    },
+    {
+      "boostEndsAt": "2026-11-29T11:30:00.000Z",
+      "boostStartsAt": "2026-11-29T11:25:00.000Z",
+      "categorySlug": "btc-updown-5m-1795951500",
+      "conditionId": "0x75bd5b04eb5bafbf0843fa2033b53c5e02f7f63bfc60d084643a836eba9520bc",
+      "createdAt": "2026-11-28T11:25:01.000Z",
+      "decimalPrecision": 2,
+      "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
+      "feeRateBps": 200,
+      "id": 4876564,
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
+      "isBoosted": false,
+      "isNegRisk": false,
+      "isVisible": true,
+      "isYieldBearing": false,
+      "kalshiMarketTicker": null,
+      "makerFeeBps": 0,
+      "marketType": null,
+      "marketVariant": "CRYPTO_UP_DOWN",
+      "oracleQuestionId": "0x60f9719e74dc34951b81e595ba4c65531731e1e0e56f56d816170acec4223670",
+      "outcomes": [
+        {
+          "bestAsk": {
+            "price": 0.5,
+            "size": 170
+          },
+          "bestBid": {
+            "price": 0.49,
+            "size": 627.2620000000001
+          },
+          "indexSet": 1,
+          "name": "Up",
+          "onChainId": "37221457320221225538800830832771859655217783503484773995192125364204079176593",
+          "status": null,
+          "team": null,
+          "variantData": null
+        },
+        {
+          "bestAsk": {
+            "price": 0.51,
+            "size": 627.2620000000001
+          },
+          "bestBid": {
+            "price": 0.5,
+            "size": 170
+          },
+          "indexSet": 2,
+          "name": "Down",
+          "onChainId": "64550676627816501837589207340164722236510579728397726494852269218384247112172",
+          "status": null,
+          "team": null,
+          "variantData": null
+        }
+      ],
+      "polymarketConditionIds": [],
+      "question": "Bitcoin Up or Down - November 29, 6:25AM-6:30AM ET",
+      "questionIndex": null,
+      "resolution": null,
+      "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
+      "rewards": {
+        "current": null,
+        "schedule": [
+          {
+            "endsAt": "2026-11-29T11:30:00.000Z",
+            "hourlyRate": 3000,
+            "startsAt": "2026-11-29T11:25:00.000Z"
+          }
+        ]
+      },
+      "seriesSlug": "btc-updown-5m",
+      "shareThreshold": 100,
+      "speedBump": {
+        "delayMs": 150,
+        "isRemovalLocked": true,
+        "liveDelayMs": null,
+        "liveFrom": null
+      },
+      "spreadThreshold": 0.06,
+      "status": "REGISTERED",
+      "team": null,
+      "title": "Bitcoin Up or Down - November 29, 6:25AM-6:30AM ET",
+      "tradingStatus": "OPEN",
+      "variantData": {
+        "endPrice": null,
+        "priceFeedId": "0x0003ef42b4d20a19409a187c39670a6f5be7ce17fc78c290d25eb45bbf769d37",
+        "priceFeedProvider": "CHAINLINK",
+        "priceFeedSymbol": "BTCUSDT",
+        "startPrice": null,
+        "type": "CRYPTO_UP_DOWN"
+      },
+      "category_id": 828769,
+      "category_slug": "btc-updown-5m-1795951500",
+      "category_title": "Bitcoin Up or Down - November 29, 6:25AM-6:30AM ET",
+      "startsAt": "2026-11-29T11:25:00.000Z",
+      "endsAt": "2026-11-29T11:30:00.000Z",
+      "duration_seconds": 300,
+      "price_feed_symbol": "BTCUSDT",
+      "crypto_variant": "CRYPTO_UP_DOWN",
+      "crypto_start_price": null,
+      "crypto_end_price": null
+    },
+    {
+      "boostEndsAt": "2026-11-29T11:35:00.000Z",
+      "boostStartsAt": "2026-11-29T11:30:00.000Z",
+      "categorySlug": "btc-updown-5m-1795951800",
+      "conditionId": "0x91fc048ba9fb646286712c1f0cc8e38362e8c94c13959a106b89df8af5cf2f40",
+      "createdAt": "2026-11-28T11:30:01.000Z",
+      "decimalPrecision": 2,
+      "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
+      "feeRateBps": 200,
+      "id": 4876582,
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
+      "isBoosted": false,
+      "isNegRisk": false,
+      "isVisible": true,
+      "isYieldBearing": false,
+      "kalshiMarketTicker": null,
+      "makerFeeBps": 0,
+      "marketType": null,
+      "marketVariant": "CRYPTO_UP_DOWN",
+      "oracleQuestionId": "0xc071e11cbc10ed013107001619610e24a708524189d49cafa4ca31d3e25cce2c",
+      "outcomes": [
+        {
+          "bestAsk": {
+            "price": 0.5,
+            "size": 170
+          },
+          "bestBid": {
+            "price": 0.49,
+            "size": 577.262
+          },
+          "indexSet": 1,
+          "name": "Up",
+          "onChainId": "110606611636377552155815978308283347846504888452043703818783338666819760620561",
+          "status": null,
+          "team": null,
+          "variantData": null
+        },
+        {
+          "bestAsk": {
+            "price": 0.51,
+            "size": 577.262
+          },
+          "bestBid": {
+            "price": 0.5,
+            "size": 170
+          },
+          "indexSet": 2,
+          "name": "Down",
+          "onChainId": "41075503695349219554384114284915256847223698431775628594828139180231634573343",
+          "status": null,
+          "team": null,
+          "variantData": null
+        }
+      ],
+      "polymarketConditionIds": [],
+      "question": "Bitcoin Up or Down - November 29, 6:30AM-6:35AM ET",
+      "questionIndex": null,
+      "resolution": null,
+      "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
+      "rewards": {
+        "current": null,
+        "schedule": [
+          {
+            "endsAt": "2026-11-29T11:35:00.000Z",
+            "hourlyRate": 3000,
+            "startsAt": "2026-11-29T11:30:00.000Z"
+          }
+        ]
+      },
+      "seriesSlug": "btc-updown-5m",
+      "shareThreshold": 100,
+      "speedBump": {
+        "delayMs": 150,
+        "isRemovalLocked": true,
+        "liveDelayMs": null,
+        "liveFrom": null
+      },
+      "spreadThreshold": 0.06,
+      "status": "REGISTERED",
+      "team": null,
+      "title": "Bitcoin Up or Down - November 29, 6:30AM-6:35AM ET",
+      "tradingStatus": "OPEN",
+      "variantData": {
+        "endPrice": null,
+        "priceFeedId": "0x0003ef42b4d20a19409a187c39670a6f5be7ce17fc78c290d25eb45bbf769d37",
+        "priceFeedProvider": "CHAINLINK",
+        "priceFeedSymbol": "BTCUSDT",
+        "startPrice": null,
+        "type": "CRYPTO_UP_DOWN"
+      },
+      "category_id": 828774,
+      "category_slug": "btc-updown-5m-1795951800",
+      "category_title": "Bitcoin Up or Down - November 29, 6:30AM-6:35AM ET",
+      "startsAt": "2026-11-29T11:30:00.000Z",
+      "endsAt": "2026-11-29T11:35:00.000Z",
+      "duration_seconds": 300,
+      "price_feed_symbol": "BTCUSDT",
+      "crypto_variant": "CRYPTO_UP_DOWN",
+      "crypto_start_price": null,
+      "crypto_end_price": null
+    },
+    {
+      "boostEndsAt": "2026-11-29T11:40:00.000Z",
+      "boostStartsAt": "2026-11-29T11:35:00.000Z",
+      "categorySlug": "btc-updown-5m-1795952100",
+      "conditionId": "0x82c20b9c27a76fb49c0b298089bf41f98b73361f7693261db2835e1868f9a767",
+      "createdAt": "2026-11-28T11:35:01.000Z",
+      "decimalPrecision": 2,
+      "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
+      "feeRateBps": 200,
+      "id": 4876636,
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
+      "isBoosted": false,
+      "isNegRisk": false,
+      "isVisible": true,
+      "isYieldBearing": false,
+      "kalshiMarketTicker": null,
+      "makerFeeBps": 0,
+      "marketType": null,
+      "marketVariant": "CRYPTO_UP_DOWN",
+      "oracleQuestionId": "0x610152d06b890ab0b60a67f54b1ae50b4e9a607130a113078246ac820dfa849c",
+      "outcomes": [
+        {
+          "bestAsk": {
+            "price": 0.5,
+            "size": 170
+          },
+          "bestBid": {
+            "price": 0.49,
+            "size": 580.262
+          },
+          "indexSet": 1,
+          "name": "Up",
+          "onChainId": "46895815982142881710948895751329606504962283332133711417715533807509807502733",
+          "status": null,
+          "team": null,
+          "variantData": null
+        },
+        {
+          "bestAsk": {
+            "price": 0.51,
+            "size": 580.262
+          },
+          "bestBid": {
+            "price": 0.5,
+            "size": 170
+          },
+          "indexSet": 2,
+          "name": "Down",
+          "onChainId": "70797234110309939180509154823183201976606573863974532165194933488273469323901",
+          "status": null,
+          "team": null,
+          "variantData": null
+        }
+      ],
+      "polymarketConditionIds": [],
+      "question": "Bitcoin Up or Down - November 29, 6:35AM-6:40AM ET",
+      "questionIndex": null,
+      "resolution": null,
+      "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
+      "rewards": {
+        "current": null,
+        "schedule": [
+          {
+            "endsAt": "2026-11-29T11:40:00.000Z",
+            "hourlyRate": 3000,
+            "startsAt": "2026-11-29T11:35:00.000Z"
+          }
+        ]
+      },
+      "seriesSlug": "btc-updown-5m",
+      "shareThreshold": 100,
+      "speedBump": {
+        "delayMs": 150,
+        "isRemovalLocked": true,
+        "liveDelayMs": null,
+        "liveFrom": null
+      },
+      "spreadThreshold": 0.06,
+      "status": "REGISTERED",
+      "team": null,
+      "title": "Bitcoin Up or Down - November 29, 6:35AM-6:40AM ET",
+      "tradingStatus": "OPEN",
+      "variantData": {
+        "endPrice": null,
+        "priceFeedId": "0x0003ef42b4d20a19409a187c39670a6f5be7ce17fc78c290d25eb45bbf769d37",
+        "priceFeedProvider": "CHAINLINK",
+        "priceFeedSymbol": "BTCUSDT",
+        "startPrice": null,
+        "type": "CRYPTO_UP_DOWN"
+      },
+      "category_id": 828795,
+      "category_slug": "btc-updown-5m-1795952100",
+      "category_title": "Bitcoin Up or Down - November 29, 6:35AM-6:40AM ET",
+      "startsAt": "2026-11-29T11:35:00.000Z",
+      "endsAt": "2026-11-29T11:40:00.000Z",
+      "duration_seconds": 300,
+      "price_feed_symbol": "BTCUSDT",
+      "crypto_variant": "CRYPTO_UP_DOWN",
+      "crypto_start_price": null,
+      "crypto_end_price": null
+    },
+    {
+      "boostEndsAt": "2026-11-29T11:45:00.000Z",
+      "boostStartsAt": "2026-11-29T11:40:00.000Z",
+      "categorySlug": "btc-updown-5m-1795952400",
+      "conditionId": "0x410171014bcdaf5ef2237ebe545d03f147bc617da6fd206cff7ede7a8a4cf226",
+      "createdAt": "2026-11-28T11:40:01.000Z",
+      "decimalPrecision": 2,
+      "description": "This market will resolve to \"Up\" if the BTC/USDT price at the end of the time range specified in the title is greater than the price at the beginning of that range.\r\n\r\nIt will resolve to \"Down\" if the BTC/USDT price at the end of the time range is lower than the price at the beginning of that range.\r\n\r\nIf the two prices are exactly equal, the market will resolve 50-50.\r\n\r\nThe primary resolution source for this market is Chainlink, specifically the BTC/USDT data stream available at https://data.chain.link/streams/btc-usdt-topofbook-datalink.\r\n\r\nThe Chainlink stream uses the mid-price, which is calculated as the average price between the bid and ask prices from Binance's Top of Book, converted into the quote currency.\r\n\r\nThis market is based solely on the price reported by the Chainlink BTC/USDT data stream, not on other sources or spot markets.\r\n\r\nIf Chainlink data is unavailable or otherwise unusable for resolution, the market will resolve based on a consensus of reliable sources.",
+      "feeRateBps": 200,
+      "id": 4876678,
+      "imageUrl": "https://static.predict.fun/automarket-btc-usd-5-minutes-gold",
+      "isBoosted": false,
+      "isNegRisk": false,
+      "isVisible": true,
+      "isYieldBearing": false,
+      "kalshiMarketTicker": null,
+      "makerFeeBps": 0,
+      "marketType": null,
+      "marketVariant": "CRYPTO_UP_DOWN",
+      "oracleQuestionId": "0x7d7c6ad1d5c777bbe47e36c6c6bd1fcabd5bc86e4c1a85bff6c1254e5bf595b5",
+      "outcomes": [
+        {
+          "bestAsk": {
+            "price": 0.5,
+            "size": 170
+          },
+          "bestBid": {
+            "price": 0.49,
+            "size": 479.22278431372547
+          },
+          "indexSet": 1,
+          "name": "Up",
+          "onChainId": "97084865016336053063457182988282760312612016432010897339875010655801621077587",
+          "status": null,
+          "team": null,
+          "variantData": null
+        },
+        {
+          "bestAsk": {
+            "price": 0.51,
+            "size": 479.22278431372547
+          },
+          "bestBid": {
+            "price": 0.5,
+            "size": 170
+          },
+          "indexSet": 2,
+          "name": "Down",
+          "onChainId": "79195001488499233946817324732261542589130528968366658204514851335431390994842",
+          "status": null,
+          "team": null,
+          "variantData": null
+        }
+      ],
+      "polymarketConditionIds": [],
+      "question": "Bitcoin Up or Down - November 29, 6:40AM-6:45AM ET",
+      "questionIndex": null,
+      "resolution": null,
+      "resolverAddress": "0x77620FAb2969dF2D5696F1f081940E416Cf17cA5",
+      "rewards": {
+        "current": null,
+        "schedule": [
+          {
+            "endsAt": "2026-11-29T11:45:00.000Z",
+            "hourlyRate": 3000,
+            "startsAt": "2026-11-29T11:40:00.000Z"
+          }
+        ]
+      },
+      "seriesSlug": "btc-updown-5m",
+      "shareThreshold": 100,
+      "speedBump": {
+        "delayMs": 150,
+        "isRemovalLocked": true,
+        "liveDelayMs": null,
+        "liveFrom": null
+      },
+      "spreadThreshold": 0.06,
+      "status": "REGISTERED",
+      "team": null,
+      "title": "Bitcoin Up or Down - November 29, 6:40AM-6:45AM ET",
+      "tradingStatus": "OPEN",
+      "variantData": {
+        "endPrice": null,
+        "priceFeedId": "0x0003ef42b4d20a19409a187c39670a6f5be7ce17fc78c290d25eb45bbf769d37",
+        "priceFeedProvider": "CHAINLINK",
+        "priceFeedSymbol": "BTCUSDT",
+        "startPrice": null,
+        "type": "CRYPTO_UP_DOWN"
+      },
+      "category_id": 828799,
+      "category_slug": "btc-updown-5m-1795952400",
+      "category_title": "Bitcoin Up or Down - November 29, 6:40AM-6:45AM ET",
+      "startsAt": "2026-11-29T11:40:00.000Z",
+      "endsAt": "2026-11-29T11:45:00.000Z",
       "duration_seconds": 300,
       "price_feed_symbol": "BTCUSDT",
       "crypto_variant": "CRYPTO_UP_DOWN",
